@@ -58,7 +58,7 @@ I work on full-stack web and mobile apps, mostly in TypeScript. At work that has
 | Domain | What I have built |
 |---|---|
 | **Travel and booking** | Most of the booking UI for a live flight and hotel website: search results, seats and meals, traveller details, hotel pages and booking status. Worked with the team on the NestJS APIs for flight and hotel booking. |
-| **Holds and payments** | Booking holds with expiry and reminders, and full and partial cancellation with a background job that keeps checking until it is confirmed. Recovery of abandoned bookings over WhatsApp and email. |
+| **Holds and payments** | Seat holds that expire, holds for paid bookings with reminders for staff, and full and partial cancellation with a background job that keeps checking until it is confirmed. Recovery of abandoned bookings over WhatsApp and email. |
 | **Notifications** | Web push for an admin PWA with signed action tokens, WhatsApp and email templates, and in-browser calling through a WhatsApp Business API provider. |
 | **CMS and permissions** | A site CMS for a B2B group-booking platform: publishing, branding, media library, SEO fields, and permission-based roles enforced server-side. |
 | **Multi-role apps** | One React Native app serving patients, delivery partners and merchants with different permissions and screens. |
