@@ -59,8 +59,8 @@ Most of my work has been on systems where being wrong costs something real: book
 
 | Domain | What I have built |
 |---|---|
-| **Travel and booking** | Flight and hotel funnels from search to seats to payment to confirmation. GDS supplier integrations for live search, fare rules, booking, ticketing and cancellation. A fare calendar, itinerary share pages and customer PDFs. |
-| **Holds and payments** | Seat and booking holds with expiry and reminder jobs, refunds, full and partial cancellation, and recovery of abandoned bookings over WhatsApp and email. |
+| **Travel and booking** | Most of the booking UI for a live flight and hotel website: search results, seats and meals, traveller details, hotel pages and booking status. Worked with the team on the NestJS APIs for flight and hotel booking. |
+| **Holds and payments** | Booking holds with expiry and reminders, and full and partial cancellation with a background job that keeps checking until it is confirmed. Recovery of abandoned bookings over WhatsApp and email. |
 | **Notifications** | Web push for an admin PWA with signed action tokens, WhatsApp and email templates, and in-browser calling through a WhatsApp Business API provider. |
 | **CMS and permissions** | A site CMS for a B2B group-booking platform: publishing, branding, media library, SEO fields, and permission-based roles enforced server-side. |
 | **Multi-role apps** | One React Native app serving patients, delivery partners and merchants with different permissions and screens. |
@@ -114,7 +114,7 @@ Most of my work has been on systems where being wrong costs something real: book
 
 | | |
 |---|---|
-| **[Recallify](https://github.com/yatharthrathii/Recallify)** | Spaced repetition that shows its work. FSRS-6 written by hand and checked against the reference library on 19,000 generated cases. 300+ tests. Next.js, NestJS, PostgreSQL. [Live](https://recallify-five.vercel.app) |
+| **[Recallify](https://github.com/yatharthrathii/Recallify)** | Spaced repetition that shows its work. Its own FSRS-6 scheduler, checked against the reference library on 19,000 generated cases. 300+ tests. Next.js, NestJS, PostgreSQL. [Live](https://recallify-five.vercel.app) |
 | **[build-or-break](https://github.com/yatharthrathii/build-or-break)** | An Android routine app that replans your day when you run late and measures whether its alarms actually rang. 650+ tests, no server, no internet permission. Kotlin, Jetpack Compose. |
 
 <br/>
