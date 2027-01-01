@@ -8,7 +8,7 @@ TypeScript · NestJS · Next.js · React · PostgreSQL · Kotlin
 
 <br/>
 
-**1+ year building web and mobile products in production** &nbsp;·&nbsp; Open to full-stack and backend roles
+**1+ year building web and mobile products in production**
 
 <br/>
 
