@@ -22,9 +22,7 @@ TypeScript · NestJS · Next.js · React · PostgreSQL · Kotlin
 
 ## About
 
-I build full-stack web and mobile applications, from the database and API layer up to the interface people actually use.
-
-Most of my work has been on systems where being wrong costs something real: booking flows, payments, third-party integrations, authentication. That shaped how I write code. Types over comments, module boundaries that stay put, and error handling that tells you the truth instead of failing silently.
+I work on full-stack web and mobile apps, mostly in TypeScript. At work that has been flight and hotel booking, cancellations and third-party APIs. After work I build my own apps, and two of them are listed below.
 
 <br/>
 
@@ -34,21 +32,21 @@ Most of my work has been on systems where being wrong costs something real: book
   <tr>
     <td width="50%" valign="top">
       <h3>Backend and APIs</h3>
-      <p>REST APIs in NestJS on PostgreSQL with Prisma. Auth, role-based access, background jobs with Redis and BullMQ, and contracts defined once in Zod and shared with the client.</p>
+      <p>REST APIs in NestJS on PostgreSQL with Prisma. Auth, role-based access, background jobs with Redis and BullMQ, and Zod schemas shared with the client.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Web applications</h3>
-      <p>Next.js and React with TypeScript. Design systems on Tailwind and shadcn, data fetching with TanStack Query, and state with Redux Toolkit where it earns its place.</p>
+      <p>Next.js and React with TypeScript. Design systems on Tailwind and shadcn, data fetching with TanStack Query, and Redux Toolkit when the state gets big.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Mobile</h3>
-      <p>Native Android in Kotlin and Jetpack Compose, with Room, Hilt and the scheduling and background-work constraints that come with real devices. Cross-platform in React Native.</p>
+      <p>Native Android in Kotlin and Jetpack Compose, with Room, Hilt, alarms and background work. Cross-platform apps in React Native.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Delivery and quality</h3>
-      <p>Monorepos with pnpm and Turborepo, Docker for local and CI, GitHub Actions pipelines, and tests at every layer: Jest and Vitest for units, Playwright for user journeys.</p>
+      <p>Monorepos with pnpm and Turborepo, Docker for local and CI, GitHub Actions pipelines, Jest and Vitest for unit tests, and Playwright for end-to-end tests.</p>
     </td>
   </tr>
 </table>
@@ -64,9 +62,9 @@ Most of my work has been on systems where being wrong costs something real: book
 | **Notifications** | Web push for an admin PWA with signed action tokens, WhatsApp and email templates, and in-browser calling through a WhatsApp Business API provider. |
 | **CMS and permissions** | A site CMS for a B2B group-booking platform: publishing, branding, media library, SEO fields, and permission-based roles enforced server-side. |
 | **Multi-role apps** | One React Native app serving patients, delivery partners and merchants with different permissions and screens. |
-| **AI in production** | An LLM chatbot for health queries in a shipped mobile app, and AI card drafting in Recallify with a daily allowance reserved under a row lock. |
+| **AI in production** | An LLM chatbot for health queries in a shipped mobile app, and AI card drafting in Recallify with a daily limit for each user. |
 | **E-commerce** | Storefronts and admin panels: catalogue, cart, orders and their lifecycle. |
-| **Leading** | Led a team of four developers: interviewing, code review, mentoring, and keeping a shared codebase consistent. |
+| **Leading** | Led a team of four developers. I interviewed them, split the work and reviewed their code. |
 
 <br/>
 
@@ -114,19 +112,19 @@ Most of my work has been on systems where being wrong costs something real: book
 
 | | |
 |---|---|
-| **[Recallify](https://github.com/yatharthrathii/Recallify)** | Spaced repetition that shows its work. Its own FSRS-6 scheduler, checked against the reference library on 19,000 generated cases. 300+ tests. Next.js, NestJS, PostgreSQL. [Live](https://recallify-five.vercel.app) |
+| **[Recallify](https://github.com/yatharthrathii/Recallify)** | A flashcard app that shows you why each card is due. Its own FSRS-6 scheduler, checked against the reference library on 19,000 generated cases. 300+ tests. Next.js, NestJS, PostgreSQL. [Live](https://recallify-five.vercel.app) |
 | **[build-or-break](https://github.com/yatharthrathii/build-or-break)** | An Android routine app that replans your day when you run late and measures whether its alarms actually rang. 650+ tests, no server, no internet permission. Kotlin, Jetpack Compose. |
 
 <br/>
 
 ## How I work
 
-- **The README does not claim what the code does not do.** Status is written down before features are announced, and updated when the code moves.
-- **Pure logic stays pure.** Business rules live in modules with no framework imports, so they test in milliseconds and survive a framework change.
-- **Errors are reported, not swallowed.** A startup failure says why and exits. A failed action tells the user. Silence is the bug.
+- I keep business logic in its own files with no framework code, so it is easy to test.
+- I don't hide errors. If something fails, the user should see it and so should we.
+- If a feature is not built yet, the README says so.
 
 <br/>
 
 <div align="center">
-<sub>The pinned repositories below are the proof for everything above. Work history and references are on <a href="https://linkedin.com/in/yatharthrathii">LinkedIn</a>.</sub>
+<sub>My work history is on <a href="https://linkedin.com/in/yatharthrathii">LinkedIn</a>.</sub>
 </div>
